@@ -639,8 +639,8 @@ window.MUROGOLO_CREST = "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBD
 (function () {
   if (!document.getElementById('schoolMap')) return;
 /* Verified Murogolo Primary School pin from Google Maps:
-   Unnamed Road, Muila - { lat: -23.3611017, lng: 29.9742739 }. */
-var SCHOOL = { lat: -23.3611017, lng: 29.9742739 };
+   Unnamed Road, Muila - { lat: -23.3998544, lng: 29.9183135 }. */
+var SCHOOL = { lat: -23.3998544, lng: 29.9183135 };
 var place = SCHOOL.lat !== null ? SCHOOL.lat + ',' + SCHOOL.lng : 'Murogolo Primary School, Tshitale, Limpopo';
 var frame = document.getElementById('schoolMap');
 function setMap(t) {
