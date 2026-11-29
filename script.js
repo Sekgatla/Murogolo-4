@@ -638,9 +638,9 @@ window.MUROGOLO_CREST = "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBD
 /* ===== Contact: map ===== */
 (function () {
   if (!document.getElementById('schoolMap')) return;
-/* School pin. For an exact pin: in Google Maps press and hold on the school, copy the two numbers shown,
-   and paste them here, e.g. { lat: -23.2345, lng: 29.9876 }. Until then the map searches the school's name. */
-var SCHOOL = { lat: null, lng: null };
+/* Verified Murogolo Primary School pin from Google Maps:
+   Unnamed Road, Muila - { lat: -23.3611017, lng: 29.9742739 }. */
+var SCHOOL = { lat: -23.3611017, lng: 29.9742739 };
 var place = SCHOOL.lat !== null ? SCHOOL.lat + ',' + SCHOOL.lng : 'Murogolo Primary School, Tshitale, Limpopo';
 var frame = document.getElementById('schoolMap');
 function setMap(t) {
